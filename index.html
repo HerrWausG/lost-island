@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Lost Island · Das letzte Signal</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<div id="hud" hidden>
+ <header><div class="brand">LOST ISLAND <span id="zone"></span></div><div class="actions"><button id="objective">Logbuch</button><button id="map">Karte</button><button id="hint">Hilfe</button><button id="options">⚙ <span>Optionen</span></button></div></header>
+ <div id="aim" aria-hidden="true"></div><div id="prompt"></div>
+ <footer><div id="pad" aria-label="Bewegung"><button data-move="w" aria-label="Vorwärts">↑</button><button data-move="a" aria-label="Links">←</button><button data-move="s" aria-label="Rückwärts">↓</button><button data-move="d" aria-label="Rechts">→</button></div><div id="inventory" aria-label="Inventar"></div><button id="use">Untersuchen <kbd>E</kbd></button></footer>
+</div>
+<dialog id="modal"><article><button id="close" aria-label="Schließen">×</button><h2 id="modalTitle"></h2><div id="modalBody"></div></article></dialog>
+<section id="boot"><article><p class="eyebrow">DAS LETZTE SIGNAL</p><h1>Lost Island</h1><p>Nach einem Sturm strandet ihr auf einer verlassenen Insel. Findet Werkzeuge, folgt den Spuren und setzt einen Notruf ab.</p><div id="bootButtons"><button id="start" disabled>Mission starten</button><button id="resume" hidden>Fortsetzen</button></div><p id="load" role="status">Die Insel wird geladen …</p><p class="controls">WASD oder Pfeiltasten zum Laufen · Maus ziehen zum Umsehen · E zum Untersuchen<br>Auf der Tafel: Pfeile halten und das Bild mit dem Finger ziehen.</p></article></section>
+<script type="module" src="main.js"></script></body></html>
